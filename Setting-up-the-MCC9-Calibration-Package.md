@@ -1,4 +1,4 @@
-# Setting up the MCC9 Calibration Package
+## Setting up the MCC9 Calibration Package
 
 1. Create the directory to hold your development area scripts as well as the parent directory to the development area.
 ```
