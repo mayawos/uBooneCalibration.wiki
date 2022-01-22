@@ -67,9 +67,10 @@ Note that if you are not on the build machine, then the maximum number of cores 
 ## Quick Start
 Once you are done with all of the above steps, then the next time you log in into the uboone machine, you can set up this environment just by doing the following. (you can also put this in the setup script for ease of use)
 
-source 
+```
 cd /uboone/app/users/$USER/uboonecode_v08_00_00_57/dev
 source ../setup.sh
+```
 
 If you've made changes and want to recompile:
 ```
