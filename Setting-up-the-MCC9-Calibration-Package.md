@@ -65,7 +65,7 @@ mrbslp
 Note that if you are not on the build machine, then the maximum number of cores that you can supply for the code above is `-j 4`
 
 ## Quick Start
-Once you are done with all of the above steps, then the next time you log in into the uboone machine, you can set up this environment just by doing the following. (you can also put this in the setup script for ease of use)
+Once you are done with all of the above steps, then the next time you log in into the uboone machine, you can set up this environment just by doing the following.
 
 ```
 cd /uboone/app/users/$USER/uboonecode_v08_00_00_57/dev
