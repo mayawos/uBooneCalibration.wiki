@@ -20,7 +20,7 @@ source /uboone/app/users/$USER/uboonecode_v08_00_00_57/setup.sh
 ```
 Note that you will see an error coming from the last line of the script because you haven't created the development area just yet. Note that this should be a one-time error which you should not see again once your development area has been set up.
 
-4. Creata the development area where you are going to work on the update to the codes as well as the place to launch the grid jobs: 
+4. Create the development area where you are going to work on the update to the codes as well as the place to launch the grid jobs: 
 ```
 mkdir /uboone/app/users/$USER/uboonecode_v08_00_00_57/dev
 cd /uboone/app/users/$USER/uboonecode_v08_00_00_57/dev
@@ -76,4 +76,5 @@ If you've made changes and want to recompile:
 ```
 cd $MRB_BUILDDIR
 mrb install
+mrbslp
 ```
