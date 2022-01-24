@@ -55,7 +55,7 @@ git remote update
 git checkout -b feature/wospakrk_SCET0calib origin/feature/wospakrk_SCET0calib
 ```
 
-8. Move to $MRB_BUILDDIR to build all the code you just grabbed. The compilation and installation usually take a while, so it's recommended that you do this on the uboonebuild01 machine to get the maximum number of cores and multithreaded the compilation/installation.
+8. Move to `$MRB_BUILDDIR` to build all the code you just grabbed. The compilation and installation usually take a while, so it's recommended that you do this on the uboonebuild01 machine to get the maximum number of cores and multithreaded the compilation/installation.
 ```
 cd $MRB_BUILDDIR
 mrbsetenv
